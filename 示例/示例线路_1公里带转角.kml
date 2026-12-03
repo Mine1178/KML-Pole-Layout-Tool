@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="UTF-8"?><kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2"><Document><Placemark><name>示例路由（1公里）</name><LineString><tessellate>1</tessellate><coordinates>103.79000000,25.49000000,0 103.79576415,25.49140168,0 103.79881166,25.48908071,0</coordinates></LineString></Placemark></Document></kml>
